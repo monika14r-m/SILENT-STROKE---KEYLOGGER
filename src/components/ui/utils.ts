@@ -1,6 +1,8 @@
-import { clsx, type ClassValue } from "clsx";
-import { twMerge } from "tailwind-merge";
+const { clsx } = require("clsx");
+const { twMerge } = require("tailwind-merge");
 
-export function cn(...inputs: ClassValue[]) {
+function cn(...inputs) {
   return twMerge(clsx(inputs));
 }
+
+module.exports = { cn };
